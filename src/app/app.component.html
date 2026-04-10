@@ -9,29 +9,67 @@
 
 <!-- task 4 -->
 <ul class="list-group">
-  <li class="list-group-item"
-  *ngFor="let user of users">
+  <li class="list-group-item" *ngFor="let user of users">
     Student Name is {{user}}
   </li>
 </ul>
 
 <!-- task 5 -->
 <ul class="list-group">
-  <li class="list-group-item"
-  *ngFor="let number of numbers">
+  <li class="list-group-item" *ngFor="let number of numbers">
     roll number is {{number}}
   </li>
 </ul>
 
 <!-- task 6 -->
 <ul class="list-group">
-  <li class="list-group-item"
-  *ngFor="let student of students">
+  <li class="list-group-item" *ngFor="let student of students">
     Student name is {{student.name}} and age is {{student.age}} at {{student.city}}
   </li>
 </ul>
 
 <!-- task 7 -->
 
+<table class="table table-bordered">
+  <tr>
+    <th>id</th>
+    <th>name</th>
+    <th>salary</th>
+  </tr>
+
+  <tr *ngFor="let employee of employees">
+    <td>{{employee.id}}</td>
+    <td>{{employee.name}}</td>
+    <td>{{employee.salary}}</td>
+  </tr>
+</table>
 
 
+<!-- task 8 -->
+<div class="container">
+  <div class="row">
+    <div class="card">
+      <div class="card-body" *ngFor="let movie of movies">
+        <h5 class="card-title">{{movie.name}}</h5>
+        <p class="card-text">Rating:{{movie.rating}}</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- task 9 -->
+<ul class="list-group">
+  <li class="list-group-item" 
+  *ngFor="let product of products">
+    The {{product.name}} Prise is {{product.price}}
+  </li>
+</ul>
+
+<!-- task 10 -->
+ <p>list of fruits</p>
+<ul class="list-group">
+  <li class="list-group-item" 
+  *ngFor="let fruit of fruits">
+    {{fruit}}
+  </li>
+</ul>
